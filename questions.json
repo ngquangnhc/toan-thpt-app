@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T16:40:00+07:00",
+  "overwrite": true,
+  "questions": [
+    {
+      "id": "10_1_1",
+      "grade": 10,
+      "chapter": "Mệnh đề và tập hợp",
+      "level": "Nhận biết",
+      "type": "mcq",
+      "question": "Mệnh đề phủ định của mệnh đề $P: \"\\forall x \\in \\mathbb{R}, x^2 + 1 > 0\"$ là:",
+      "options": [
+        "$\\exists x \\in \\mathbb{R}, x^2 + 1 \\le 0$",
+        "$\\forall x \\in \\mathbb{R}, x^2 + 1 \\le 0$",
+        "$\\exists x \\in \\mathbb{R}, x^2 + 1 < 0$",
+        "$\\forall x \\in \\mathbb{R}, x^2 + 1 = 0$"
+      ],
+      "answer": 0,
+      "hint": "Phủ định của $\\forall$ là $\\exists$, phủ định của $>$ là $\\le$.",
+      "solution": "Đổi $\\forall$ thành $\\exists$ và đổi dấu $>$ thành $\\le$, ta được $\\overline{P}: \"\\exists x \\in \\mathbb{R}, x^2 + 1 \\le 0\"$."
+    },
+    {
+      "id": "11_3_TBL_01",
+      "grade": 11,
+      "chapter": "Mẫu số liệu ghép nhóm",
+      "level": "Thông hiểu",
+      "type": "tf",
+      "question": "Cho bảng tần số ghép nhóm chiều cao của học sinh. Xét tính đúng sai:",
+      "tableHtml": "<table><thead><tr><th>Nhóm</th><th>$[150;160)$</th><th>$[160;170)$</th><th>$[170;180)$</th></tr></thead><tbody><tr><td>Tần số</td><td>5</td><td>15</td><td>10</td></tr></tbody></table>",
+      "subQuestions": [
+        "Cỡ mẫu $n = 30$.",
+        "Giá trị đại diện nhóm $[160;170)$ là $165$.",
+        "Nhóm chứa mốt là $[150;160)$.",
+        "Số trung bình ghép nhóm lớn hơn $165$."
+      ],
+      "answer": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "hint": "Cộng các tần số để tìm $n$; nhóm có tần số lớn nhất là $[160;170)$.",
+      "solution": "a) Đúng ($n=5+15+10=30$).<br>b) Đúng.<br>c) Sai vì nhóm mốt là $[160;170)$.<br>d) Đúng vì $\\overline{x} = (5\\cdot 155 + 15\\cdot 165 + 10\\cdot 175)/30 = 5000/30 \\approx 166.67 > 165$."
+    },
+    {
+      "id": "12_1_SVG_01",
+      "grade": 12,
+      "chapter": "Ứng dụng đạo hàm để khảo sát hàm số",
+      "level": "Thông hiểu",
+      "type": "mcq",
+      "question": "Quan sát bảng xét dấu đạo hàm và đồ thị hàm số $y = f(x)$ dưới đây. Hàm số đồng biến trên khoảng nào?",
+      "tableHtml": "<table><thead><tr><th>$x$</th><th>$-\\infty$</th><th>$0$</th><th>$2$</th><th>$+\\infty$</th></tr></thead><tbody><tr><td>$y'$</td><td>+</td><td>0</td><td>-</td><td>+</td></tr></tbody></table>",
+      "imageSvg": "<svg viewBox=\"0 0 240 120\" width=\"240\" height=\"120\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"100\" x2=\"220\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"110\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 25 95 Q 60 15 110 75 T 205 20\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"66\" y=\"22\" font-weight=\"bold\" font-size=\"12\">y</text><text x=\"210\" y=\"114\" font-weight=\"bold\" font-size=\"12\">x</text></svg>",
+      "options": [
+        "$(-\\infty; 0)$",
+        "$(0; 2)$",
+        "$(-1; 1)$",
+        "$(1; 3)$"
+      ],
+      "answer": 0,
+      "hint": "Dựa vào dấu của $y'$ trên bảng biến thiên hoặc chiều đi lên của đồ thị.",
+      "solution": "Trên $(-\\infty; 0)$, $y' > 0$ và đồ thị đi lên nên hàm số đồng biến."
+    }
+  ]
+}
